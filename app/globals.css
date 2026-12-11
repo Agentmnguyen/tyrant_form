@@ -1203,7 +1203,7 @@ button:focus-visible {
 .alliance-badge.sfs { color: #b9efff; border-color: rgba(67, 215, 255, 0.45); }
 .alliance-badge.zro { color: #b6f7d0; border-color: rgba(96, 243, 180, 0.45); }
 .alliance-badge.lgn { color: #f8d9ff; border-color: rgba(228, 128, 255, 0.45); }
-.alliance-badge.tex { color: #ffe0a3; border-color: rgba(255, 200, 87, 0.5); }
+.alliance-badge.rld { color: #ffe0a3; border-color: rgba(255, 200, 87, 0.5); }
 .alliance-badge[class~="academy/other"] { color: #d0dcff; border-color: rgba(140, 164, 255, 0.45); }
 
 .empty {
